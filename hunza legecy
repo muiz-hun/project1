@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Plant Your Legacy - Hunza</title>
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f9f4;
+    color: #333;
+}
+header {
+    background: url('https://images.unsplash.com/photo-1501785888041-af3ef285b470') no-repeat center center/cover;
+    height: 90vh;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+header h1 {
+    font-size: 3em;
+    background: rgba(0,0,0,0.5);
+    padding: 20px;
+}
+section {
+    padding: 50px 20px;
+    text-align: center;
+}
+.btn {
+    background-color: #2e8b57;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+.packages {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+.card {
+    background: white;
+    padding: 20px;
+    width: 250px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+footer {
+    background-color: #2e8b57;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Plant Your Legacy in Hunza</h1>
+</header>
+
+<section>
+    <h2>About Our Project</h2>
+    <p>When you visit Hunza and Northern Pakistan, you don’t just see the mountains — you leave a living legacy.</p>
+    <p>Plant a tree. Get a certificate. Receive yearly growth updates.</p>
+</section>
+
+<section>
+    <h2>How It Works</h2>
+    <p>1. Visit Hunza</p>
+    <p>2. Choose your tree package</p>
+    <p>3. Plant your tree</p>
+    <p>4. Receive GPS & updates</p>
+</section>
+
+<section>
+    <h2>Our Packages</h2>
+    <div class="packages">
+        <div class="card">
+            <h3>Bronze</h3>
+            <p>1 Tree</p>
+            <p>Certificate</p>
+            <p>$50</p>
+        </div>
+        <div class="card">
+            <h3>Silver</h3>
+            <p>3 Trees</p>
+            <p>GPS Tracking</p>
+            <p>$120</p>
+        </div>
+        <div class="card">
+            <h3>Gold</h3>
+            <p>10 Trees</p>
+            <p>VIP Experience</p>
+            <p>$500</p>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2>Partner With Us</h2>
+    <p>We work with hotels, international tour companies, and NGOs to build a greener future.</p>
+    <a href="#" class="btn">Contact Us</a>
+</section>
+
+<footer>
+    <p>© 2026 Plant Your Legacy - Hunza, Northern Pakistan</p>
+</footer>
+
+</body>
+</html>
